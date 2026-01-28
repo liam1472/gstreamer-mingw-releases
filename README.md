@@ -1,0 +1,2 @@
+# gstreamer-mingw-releases
+gstreamer
